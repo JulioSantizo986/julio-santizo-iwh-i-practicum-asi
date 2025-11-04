@@ -10,7 +10,7 @@ La aplicación está construida con Node.js, Express, Axios y Pug, y permite cre
 
 ---
 
-## 📎 Enlace al repositorio
+## Enlace al repositorio
 [https://github.com/JulioSantizo986/julio-santizo-iwh-i-practicum-asi](https://github.com/JulioSantizo986/julio-santizo-iwh-i-practicum-asi)
 
 ---

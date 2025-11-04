@@ -1,23 +1,35 @@
-# Julio Santizo - Integrating With HubSpot I: Foundations Practicum
+# Julio Santizo - HubSpot Practicum
 
-## Enlace al objeto personalizado
-[Ver mis registros de Cines en HubSpot](https://app.hubspot.com/contacts/50564796/objects/2-52518176/views/all/list)
+Este proyecto fue creado como parte del **Integrating With HubSpot I: Foundations Practicum**.  
+La aplicación está construida con Node.js, Express, Axios y Pug, y permite crear y listar registros de un objeto personalizado en HubSpot.
 
-## Descripción
-Esta aplicación Node.js permite crear y listar registros del objeto personalizado **Cines** en HubSpot, usando Express, Axios y Pug.
+---
 
-### Propiedades del objeto:
-- **Nombre** (texto)
-- **Género** (texto)
-- **Estreno** (número)
+## Información del estudiante
+**Nombre:** Julio Gilberto Santizo Maldonado
+
+---
+
+## 📎 Enlace al repositorio
+[https://github.com/JulioSantizo986/julio-santizo-iwh-i-practicum-asi](https://github.com/JulioSantizo986/julio-santizo-iwh-i-practicum-asi)
+
+---
+
+## Enlace al objeto personalizado en HubSpot
+[https://app.hubspot.com/contacts/50564796/objects/2-52518176/views/all/list](https://app.hubspot.com/contacts/50564796/objects/2-52518176/views/all/list)
+
+---
 
 ## Tecnologías usadas
-- Node.js
-- Express
-- Axios
-- Pug
-- Dotenv
+- Node.js  
+- Express  
+- Axios  
+- Pug  
+- HubSpot CRM API  
 
-## Cómo ejecutar
-1. Clonar este repositorio  
-2. Crear archivo `.env` con tu token privado:
+---
+
+## Descripción del proyecto
+Este proyecto implementa un CRUD básico conectado al objeto personalizado de HubSpot **“Cines”**, permitiendo:
+- Ver una tabla de registros existentes.  
+- Agregar nuevos cines desde un formulario.  

@@ -1,0 +1,18 @@
+doctype html
+html
+  head
+    title Lista de Cines
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    h1 Lista de Cines 🎬
+    a(href="/updates") Agregar nuevo cine
+    table
+      tr
+        th Nombre
+        th Género
+        th Estreno
+      each cine in cines
+        tr
+          td= cine.properties.nombre
+          td= cine.properties.genero
+          td= cine.properties.estreno

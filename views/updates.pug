@@ -1,0 +1,24 @@
+doctype html
+html
+  head
+    title Agregar nuevo cine
+    link(rel="stylesheet", href="/style.css")
+  body
+    h1 Agregar nuevo cine
+
+    form(action="/updates" method="POST")
+      div
+        label(for="nombre") Nombre del cine:
+        input(type="text" name="nombre" id="nombre" required)
+
+      div
+        label(for="genero") Género:
+        input(type="text" name="genero" id="genero" required)
+
+      div
+        label(for="estreno") Año de estreno:
+        input(type="number" name="estreno" id="estreno" required)
+
+      button(type="submit") Agregar cine
+
+    a(href="/") ← Volver al inicio
